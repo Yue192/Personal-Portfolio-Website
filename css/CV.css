@@ -1,0 +1,23 @@
+/*style for table elements*/
+.table  {
+	--bs-table-bg: transparent;
+	--bs-table-border-color: #45280E;
+	--bs-table-cell-padding-y: 1rem;
+}
+
+th, td  {
+	font-size: 14pt;
+}
+
+/*progress bar color*/
+.progress  {
+	--bs-progress-bar-bg: #45280E;
+}
+
+/*set height for info cards*/
+@media (min-width: 992px) and (max-width: 1350px) {
+	.info  {
+		height: 130px;
+	}  
+}
+	 

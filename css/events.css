@@ -1,0 +1,56 @@
+/*timeline bar*/
+.timeline  {
+  position: relative;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  background-color: #E44C65;
+  top: 0;
+  bottom: 0;
+  left: 20%;
+  margin-left: -3px;
+}
+
+.event {
+  position: relative;
+}
+
+/*circles on timeline bar*/
+.event::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left : 19.5%;
+  background-color: white;
+  border: 5px solid #45280E;
+  top: 32%;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.card  {
+  width: 90%;
+}
+
+/*adjust bar and circle position in smaller screens*/
+@media (max-width: 992px) {
+	.timeline::after {
+		left: 15%;
+		width: 13px;
+	}
+
+	.card  {
+		width: 100%;
+	}
+
+	.event::after {
+		left: 14%;
+		width: 35px;
+  		height: 35px;
+	}
+}

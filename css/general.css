@@ -1,0 +1,65 @@
+/*set up categories for fonts*/
+.quicksand-h {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.quicksand-a {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.quicksand-p {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*effects for nav bars*/
+.navbar, footer {
+	background-color: rgba(231, 149, 157, 0.5);
+	backdrop-filter: blur(15px);
+}
+
+/*set color for text*/
+.nav-link, .section-title,.credit {
+	color: #45280E;
+}
+
+/*style for cards and forms*/
+.card  {
+	--bs-card-border-color: transparent;
+	--bs-card-cap-bg: #45280E;
+}
+
+.form-control  {
+	--bs-border-color: #45280E;
+}
+
+.input-group-text {
+  background-color: #45280E;   
+  border-color: #45280E;  
+}
+ 
+/*color for buttons */
+.btn-primary  {
+	--bs-btn-bg: #45280E;
+	--bs-btn-border-color: #45280E;
+	--bs-btn-hover-bg: #8D6F64;
+    --bs-btn-hover-border-color: #8D6F64
+}
+
+/*set an background image*/
+body  {
+  padding-top: 5.3rem;
+  margin: 0;
+  background-image: url("../images/background.png"); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed
+}

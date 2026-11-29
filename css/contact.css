@@ -1,0 +1,10 @@
+/*responsive height for text box*/
+textarea  {
+	height:150px
+}
+
+@media (max-width: 576px) {
+	textarea  {
+	  height:200px
+	}
+}

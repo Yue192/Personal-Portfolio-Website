@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset='utf-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1'>
+	<style>
+	@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+	</style>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel='stylesheet' type="text/css" href="css/CV.css">
+	<link rel='stylesheet' type="text/css" href="css/general.css">
+	<title>CV</title>
+</head>
+
+<body>
+	<!-------------- nav bar ---------------->
+	<nav class="navbar navbar-expand-lg fixed-top shadow-sm rounded-bottom" aria-label="main navigation">
+		<div class="container-fluid">
+		    <a class="navbar-brand mx-auto mx-lg-5" href="index.html"> 
+		    	<img src="images/logo.png" style="height: 60px;" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="To main page"></a>
+		    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"><span class="navbar-toggler-icon"></span></button>
+		    <div class="collapse navbar-collapse" id="navbarSupportedContent"> 
+			    <ul class="navbar-nav mx-2 mx-lg-auto gap-lg-5">
+				    <li class="nav-item"> 
+				    	<a class='nav-link fs-5 quicksand-a' href="portfolio.html" aria-label='To portfolio page'>Portfolio</a>
+				    	 </li>
+				    <li class="nav-item"> 
+				        <a class='nav-link fs-5 quicksand-a' href='CV.html' aria-label='To resume page'>Resume</a>
+				        </li>
+				    <li class="nav-item"> 
+				        <a class='nav-link fs-5 quicksand-a' href='events.html' aria-label='to events page'>Events</a>
+				    </li>
+			    </ul>
+			    <a href='download/CV.docx' download class='btn btn-primary m-2 m-lg-3 my-3 quicksand-a'>
+			    <i class="bi bi-download"></i>download CV</a>
+			    <a class='btn btn-primary m-2 m-lg-3 my-3 quicksand-a' href="contact.html" aria-label='to contact page'>Contact me</a>
+		    </div>	
+	    </div>
+	</nav>
+
+	<main>
+		<div class='container col-12 col-lg-9 p-2 p-sm-5 bg-white bg-opacity-75'>
+			<h1 class='text-center m-5 pb-sm-5 quicksand-h section-title'>Resume</h1>
+			<!-------------- biography section ---------------->
+			<div class="container">
+				<div class="mx-auto my-5">
+					<div class='row align-items-center'>
+						<div class='col-12 col-lg-5 text-center'>
+							<img src="images/main_photo.jpg" class='rounded-circle my-5' style='width:250px; height: 250px;'>
+							<h3 class='quicksand-h section-title'> Yue Zhan </h3>
+						</div>
+
+						<div class="col-12 col-lg-7 pe-lg-5">
+							<p class='lh-base fs-5 my-5 quicksand-p'> Hi, I am Yue Zhan, a digital media student studing at University of Toronto. I am skill at UI (user interface)/UX (user experience) design, graphical design, and also game design. I enjoy turning my ideas into interactive works, with useable features and clean visual designs. </p>
+							<div class='row'>
+								<div class='col-12 col-lg-6 py-3'>
+									<div class="card info shadow">
+									    <div class="card-header text-light h5 quicksand-a">Phone</div>
+											<div class="card-body">
+											    <p class="card-title my-auto quicksand-p">647-321-6906</p>
+											</div>
+									    
+									</div>
+								</div>
+
+								<div class='col-12 col-lg-6 py-3'>
+									<div class="card info shadow">
+									    <div class="card-header text-light h5 quicksand-a">Email address</div>
+											<div class="card-body">
+											    <p class="card-title my-auto quicksand-p">emilyue117@gmail.com</p>
+											</div>
+									    
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+<!-------------- education information ---------------->
+	    	<div class='container'>
+	    		<div class='mx-auto my-5 py-5'>
+	    			<h3 class='quicksand-a section-title text-center my-5'> Education </h3>
+	    			<div class='my-5'>
+	    				<div class='card shadow'>
+	    					<div class='card-body'>
+			    				<h4 class='card-title quicksand-a section-title'> High School: Shanghai DTD High School (2019-2022)</h4>
+			    				<p class='card-text quicksand-p'> IGCSE, A-level courses</p>
+			    			</div>
+			    		</div>
+	    			</div>
+
+	    			<div class='my-5'>
+	    				<div class='card shadow' data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="For detailed courses and grades, please view them in the official transcript">
+	    					<div class='card-body'>
+			    				<h4 class='card-title quicksand-a section-title'> University: University of Toronto Mississauga (2022-2026)</h4>
+			    				<p class='card-text quicksand-p'> Majored in Communication, Culture, Information & Technology and Technology, Coding & Society </p>
+			    			</div>
+		    			</div>
+	    			</div>
+	    		</div>
+	    	</div>
+
+<!-------------- table for related courses ---------------->
+	    	<div class="container my-5">
+			<h3 class='text-center m-5 quicksand-a section-title'>Related courses</h3>
+			<table class="table">
+			  <thead>
+			    <tr>
+			      <th scope="col" class='quicksand-a section-title'>Course code</th>
+			      <th scope="col" class='quicksand-a section-title'>Course name</th>
+			      <th scope="col" class='quicksand-a section-title'>Time</th>
+			    </tr>
+			  </thead>
+			  <tbody>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT111</th>
+			      <td class='quicksand-p'>Critical Coding</td>
+			      <td class='quicksand-p'>2023 Winter</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT204</th>
+			      <td class='quicksand-p'>Design Thinking I</td>
+			      <td class='quicksand-p'>2023 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT211</th>
+			      <td class='quicksand-p'>Fundamentals of User Interface Programming</td>
+			      <td class='quicksand-p'>2024 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT250</th>
+			      <td class='quicksand-p'>Foundations of Digital Design and Production</td>
+			      <td class='quicksand-p'>2024 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT260</th>
+			      <td class='quicksand-p'>Web Development and Design I</td>
+			      <td class='quicksand-p'>2024 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT270</th>
+			      <td class='quicksand-p'>Principles in Game Design</td>
+			      <td class='quicksand-p'>2025 Winter</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT285</th>
+			      <td class='quicksand-p'>Immersive Environment Design</td>
+			      <td class='quicksand-p'>2024 Winter</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT286</th>
+			      <td class='quicksand-p'>Interactive Media Design</td>
+			      <td class='quicksand-p'>2025 Winter</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT311</th>
+			      <td class='quicksand-p'>Game Design and Theory</td>
+			      <td class='quicksand-p'>2025 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT360</th>
+			      <td class='quicksand-p'>Web Development and Design II</td>
+			      <td class='quicksand-p'>2025 Fall</td>
+			    </tr>
+			    <tr>
+			      <th scope="row" class='quicksand-p'>CCT477</th>
+			      <td class='quicksand-p'>UX Design-Understanding Users</td>
+			      <td class='quicksand-p'>2025 Fall</td>
+			    </tr>
+			  </tbody>
+			</table>
+		</div>
+
+<!-------------- Skill progress bars ---------------->
+	    	<div class='container'>
+	    		<div class='mx-auto my-5 py-5'>
+	    			<h3 class='quicksand-a section-title text-center my-5'> Skills </h3>
+	    			<div class='row'>
+	    				<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="HTML progress: 80%">
+							<div class="progress-bar quicksand-a" style="width: 80%">HTML</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="css process: 70%">
+							<div class="progress-bar quicksand-a" style="width: 70%">css</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Bootstrap process: 60%">
+							<div class="progress-bar quicksand-a" style="width: 60%">Bootstrap</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Photoshop process: 95%">
+							<div class="progress-bar quicksand-a" style="width: 95%">Photoshop</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Illustrator process: 75%">
+							<div class="progress-bar quicksand-a" style="width: 75%">Adobe Illustrator</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Premiere process: 95%">
+							<div class="progress-bar quicksand-a" style="width: 95%">Premiere</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Figma process: 90%">
+							<div class="progress-bar quicksand-a" style="width: 90%">Figma</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Python process: 70%">
+							<div class="progress-bar quicksand-a" style="width: 70%">Python</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Unity process: 60%">
+							<div class="progress-bar quicksand-a" style="width: 60%">Unity</div>
+							</div>
+						</div>
+
+						<div class="col-12 col-sm-6 p-3">
+		    				<div class="progress" role="progressbar" style="height: 30px" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Maya process: 50%">
+							<div class="progress-bar quicksand-a" style="width: 50%">Maya</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+
+
+
+	</main>
+	<!-------------- footer nav ---------------->
+<footer class='container-fluid p-3 rounded-top'>
+	<div>
+		<ul class='nav justify-content-center border-bottom border-danger pb-3' >
+			<li class="nav-item">
+				<a class='nav-link quicksand-a' href="index.html">Home</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href="portfolio.html" aria-label='To portfolio page'>Portfolio</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href='CV.html' aria-label='To resume page'>Resume</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href='events.html' aria-label='to events page'>Events</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href="contact.html" aria-label='to contact page'>Contant</a>
+			</li>
+		</ul>
+		<p class='credit text-center m-2 pt-3 quicksand-h'> @ Yue Zhan 2025 </p>
+	</div>
+</footer>
+
+						
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+		const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+		const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+</script>
+<script>
+	const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+	const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+</script>
+</body>
+</html>

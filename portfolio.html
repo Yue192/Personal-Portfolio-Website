@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset='utf-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1'>
+	<style>
+	@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+	</style>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel='stylesheet' type="text/css" href="css/general.css">
+	<title>projects</title>
+</head>
+
+<body>
+	<!-------------- nav bar ---------------->
+	<nav class="navbar navbar-expand-lg fixed-top shadow-sm rounded-bottom" aria-label="main navigation">
+		<div class="container-fluid">
+		    <a class="navbar-brand mx-auto mx-lg-5" href="index.html"> 
+		    	<img src="images/logo.png" style="height: 60px;" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="To main page"></a>
+		    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"><span class="navbar-toggler-icon"></span></button>
+		    <div class="collapse navbar-collapse" id="navbarSupportedContent"> 
+			    <ul class="navbar-nav mx-2 mx-lg-auto gap-lg-5">
+				    <li class="nav-item"> 
+				    	<a class='nav-link fs-5 quicksand-a' href="portfolio.html" aria-label='To portfolio page'>Portfolio</a>
+				    	 </li>
+				    <li class="nav-item"> 
+				        <a class='nav-link fs-5 quicksand-a' href='CV.html' aria-label='To resume page'>Resume</a>
+				        </li>
+				    <li class="nav-item"> 
+				        <a class='nav-link fs-5 quicksand-a' href='events.html' aria-label='to events page'>Events</a>
+				    </li>
+			    </ul>
+			    <a href='download/CV.docx' download class='btn btn-primary m-2 m-lg-3 my-3 quicksand-a'>
+			    <i class="bi bi-download"></i>download CV</a>
+			    <a class='btn btn-primary m-2 m-lg-3 my-3 quicksand-a' href="contact.html" aria-label='to contact page'>Contact me</a>
+		    </div>	
+	    </div>
+	</nav>
+
+	<main>
+		<div class="container col-12 col-lg-9 bg-white bg-opacity-75 p-3 p-lg-5">
+			<h1 class='text-center m-5 pb-sm-5 quicksand-h section-title'>Portfolio</h1>
+
+			<!-------------- design & illustration section ---------------->
+		    <div class='container'>
+				<div class="mx-3 my-5 mx-sm-auto align-items-center gap-5">
+					<h3 class='text-center quicksand-h section-title py-5'> Designs & Illustrations </h3>
+					<div class='row align-items-stretch'>
+						<div class='col-sm-7 d-flex flex-column justify-content-between gap-4'>
+							<img src="images/cups.png" class="rounded img-fluid object-fit-cover" alt="cups designed for Grid Cafe">
+							<img src="images/illus.png" class="rounded img-fluid object-fit-cover" alt="illustration of a girl">
+						</div>
+						<div class='col-sm-5 py-4 py-sm-0'>
+							<img src='images/illus2.jpg' class='rounded w-100 h-100 object-fit-cover' alt='another illustration'>
+						</div>
+					</div>
+					<div class="pt-sm-4 pb-4">
+						<img src="images/icon_girls.png" class='rounded img-fluid' alt='icons'>
+					</div>
+					<div class='row gap-4 gap-sm-0 align-items-stretch'>
+						<div class='col-sm-7 pe-sm-2 pe-lg-3'>
+							<img src='images/menu.png' class='rounded w-100 h-100 object-fit-cover' alt='a design of cafe menu'>
+						</div>
+						<div class="col-sm-5">
+							<img src="images/self-portrait.jpg" class='rounded w-100 h-100 object-fit-cover' alt='self-portrait'>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-------------- UI design section ---------------->
+			<div class='container py-sm-5'>
+				<div class="my-5 py-lg-5 mx-sm-auto d-flex flex-column align-items-center gap-5">
+					<h3 class='text-center quicksand-h section-title'> UI design & Websites</h3>
+					<video src="videos/smart home app.mp4" class="col-12 col-sm-7 col-lg-5 rounded" controls></video>
+					<p class='fs-5 quicksand-p'> (Demo of a smart home app UI) </p>
+				</div>
+
+				<div class='row gap-4 gap-sm-0 align-items-stretch'>
+					<div class='col-sm-6 pe-sm-2 pe-lg-3'>
+						<img src='images/fresh_market.png' class='rounded w-100 h-100 object-fit-cover' alt='fresh market website'>
+					</div>
+					<div class="col-sm-6">
+						<img src="images/fresh_market2.png" class='rounded w-100 h-100 object-fit-cover' alt='fresh market website'>
+					</div>
+					<p class='fs-5 quicksand-p text-center pt-5'> (Website interface design of a online food market) </p>
+				</div>
+
+				<div class="pt-lg-5 my-5 d-flex flex-column align-items-center gap-5">
+					<img src="images/yoasobi.png" class='rounded img-fluid' alt='redesign of yoasobi website'>
+					<p class='fs-5 quicksand-p'> (A redesign of Yoasobi's website)</p>
+				</div>
+			</div>
+
+		
+			<!-------------- game design section ---------------->
+			<div class='container'>
+				<div class="mx-3 my-5 py-lg-5 mx-sm-auto d-flex flex-column align-items-center gap-5">
+					<h3 class='text-center quicksand-h section-title'> Game Design </h3>
+					<video src="videos/game environment.mp4" class="w-100 rounded" controls></video>
+					<p class='fs-5 quicksand-p'> (A game environment created in Unity) </p>
+				</div>
+			</div>
+		</div>
+
+</main>
+<!-------------- footer nav ---------------->
+<footer class='container-fluid p-3 rounded-top'>
+	<div>
+		<ul class='nav justify-content-center border-bottom border-danger pb-3' >
+			<li class="nav-item">
+				<a class='nav-link quicksand-a' href="index.html">Home</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href="portfolio.html" aria-label='To portfolio page'>Portfolio</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href='CV.html' aria-label='To resume page'>Resume</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href='events.html' aria-label='to events page'>Events</a>
+			</li>
+			<li class="nav-item">
+			    <a class='nav-link quicksand-a' href="contact.html" aria-label='to contact page'>Contant</a>
+			</li>
+		</ul>
+		<p class='credit text-center m-2 pt-3 quicksand-h'> @ Yue Zhan 2025 </p>
+	</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+	const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+	const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+</script>
+</body>
+</html>

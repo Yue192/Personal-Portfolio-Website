@@ -1,0 +1,31 @@
+/*text styles*/
+#main_title  {
+	font-size: 7vw;
+	color: #F8D0D2;
+	text-shadow: 0px 0px 15px #45280E, 0px 0px 5px #45280E;
+}
+
+#main_paragraph  {
+	font-size: 1.7vw;
+	text-shadow: -1px 0 #45280E, 0 1px #45280E, 1px 0 #45280E, 0 -1px #45280E, 0px 0px 7px #45280E;
+}
+
+.card-title  {
+	text-shadow: 0px 0px 10px #45280E;
+}
+
+/*set ratio for carousel*/
+.ratio-carousel  {
+	--bs-aspect-ratio: 50%;
+}
+
+/*adjust ratio for carousel for smaller screens*/
+@media (max-width: 768px) {
+  #main_title { font-size: 50pt }
+  #main_paragraph { font-size: 14pt }
+  .ratio-carousel  {--bs-aspect-ratio: 90%}
+}
+
+@media (max-width: 576px) {
+	.ratio-carousel  {--bs-aspect-ratio: 130%}
+}
